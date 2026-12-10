@@ -19,5 +19,8 @@ How will we store and randomly cycle through different story templates so the us
 ## Photo of the Logic Flow Diagram
 <img width="821" height="1064" alt="LogicFlowDiagram" src="https://github.com/user-attachments/assets/32fa7245-7e4e-4634-a3f4-fefeb727881e" />
 
+## Photo of the Class Diagram
+<img width="832" height="700" alt="ClassDiagram" src="https://github.com/user-attachments/assets/9d15c8ab-1724-412d-a409-e683db9b04bd" />
+
 ## Mad Lib Example Image
 <img width="798" height="794" alt="Screenshot 2026-11-05 at 8 42 23 AM" src="https://github.com/user-attachments/assets/eaa98ef6-065c-4bc6-b5f1-85466acd2197" />
